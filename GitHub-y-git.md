@@ -1,5 +1,7 @@
 # GitHub
 
+GitHub es un servicio para almacenar y administrar repositorios git.
+
 ## Crear un usuario
 
 Si no tienen una cuenta de usuario en GitHub, van a necesitar [crear una](https://github.com/signup). De ser posible dediquen un poco de tiempo a configurar su perfil, de esa forma es más fácil para otras personas reconocer su cuenta.
